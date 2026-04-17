@@ -1,0 +1,23 @@
+names:
+- c0 - Safe Driving
+- c1 - Texting
+- c2 - Talking on the phone
+- c3 - Operating the Radio
+- c4 - Drinking
+- c5 - Reaching Behind
+- c6 - Hair and Makeup
+- c7 - Talking to Passenger
+- d0 - Eyes Closed
+- d1 - Yawning
+- d2 - Nodding Off
+- d3 - Eyes Open
+nc: 12
+roboflow:
+  license: CC BY 4.0
+  project: driver-distraction-detection-jsu2o
+  url: https://universe.roboflow.com/areeba-fmpau/driver-distraction-detection-jsu2o/dataset/3
+  version: 3
+  workspace: areeba-fmpau
+test: datasets/test/images
+train: datasets/train/images
+val: datasets/valid/images
