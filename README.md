@@ -61,39 +61,50 @@ python -m venv venv
 venv\Scripts\activate   # Windows
 pip install -r requirements.txt
 ```
+---
 
-5. How to Run
-Bash
+## 5. How to Run
+
+```Bash
 
 python generate_dataset.py
 python train.py
 python evaluate.py
 python test.py
+```
+
 uvicorn app:app --reload
-Open:
+Open: http://127.0.0.1:8000/docs
 
+--- 
 
-http://127.0.0.1:8000/docs
-6. API Example
-Bash
+## 6. API Example
+
+```Bash
 
 curl -X POST "http://127.0.0.1:8000/predict" \
 -F "file=@datasets/test/images/test_0001_c1.jpg"
-7. Output
+```
+---
+
+## 7. Output
 JSON
 
 {
   "predicted_class": "c1 - Texting",
   "confidence": "87.34%"
 }
-8. Results
+---
+
+## 8. Results
 mAP@50: ~43%
 
 Precision: Low (due to synthetic data)
 
 Recall: High
+---
 
-9. Conclusion
+## 9. Conclusion
 YOLOv8 provides:
 
 Fast real-time detection
